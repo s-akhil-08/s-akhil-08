@@ -1,6 +1,6 @@
 # Hi, I'm Akhil 👋
 
-**Backend Developer | Python | Django REST Framework | PostgreSQL**
+**Backend Developer | Python | Django REST Framework **
 
 I build backend systems, REST APIs, authentication workflows, and full-stack web applications. I enjoy designing secure APIs, integrating databases, optimizing application performance, and deploying real-world projects.
 
@@ -10,8 +10,8 @@ I build backend systems, REST APIs, authentication workflows, and full-stack web
 | --- | --- |
 | **Languages** | Python, JavaScript, SQL |
 | **Backend** | Django, Django REST Framework, REST APIs, JWT, OTP Authentication |
-| **Database & Caching** | PostgreSQL, Supabase, Redis |
-| **Frontend** | React, HTML, CSS |
+| **Database & Caching** | Supabase, Redis |
+| **Frontend** | HTML, CSS |
 | **Tools & Deployment** | Git, GitHub, Postman, Render, Vercel |
 
 ## 🚀 Featured Projects
