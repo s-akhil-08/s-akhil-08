@@ -27,5 +27,5 @@ Seeking opportunities as a **Python Developer / Backend Developer**.
 
 ## 📫 Connect
 
-- **Portfolio:** [s-akhil-portfolio.vercel.app](https://s-akhil-portfolio.vercel.app)
+- **Email:** [s.akhil1929@gmail.com](mailto:s.akhil1929@gmail.com)
 - **GitHub:** [github.com/s-akhil-08](https://github.com/s-akhil-08)
