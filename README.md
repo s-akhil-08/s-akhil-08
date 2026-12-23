@@ -8,7 +8,7 @@ I build backend systems, REST APIs, authentication workflows, and full-stack web
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Python, JavaScript, SQL |
+| **Languages** | Python |
 | **Backend** | Django, Django REST Framework, REST APIs, JWT, OTP Authentication |
 | **Database & Caching** | Supabase, Redis |
 | **Frontend** | HTML, CSS |
